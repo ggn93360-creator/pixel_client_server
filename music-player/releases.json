@@ -4,6 +4,44 @@
   },
   "releases": [
     {
+      "version": "v2.19",
+      "title": "Music Player 2.19",
+      "date": "2026-12-27",
+      "channel": "stable",
+      "notes": [
+        "Кастомный скроллбар перенесён на левую сторону. На PC (WebView2) вертикальная полоса прокрутки теперь у левого края основной области, бокового меню, списков соцсети и чатов. На Android — у левого края экранов, списка соцсети и чата.",
+        "В чатах входящие сообщения остаются слева, свои — справа; текст, строки поиска, карточки, верхняя панель и сетки сохраняют обычный вид слева направо.",
+        "Градиентный бегунок-«пилюля» в цветах выбранной темы (Flow, Copper Cinema, Neon Pulse, Aurora Glass; в светлой теме — медные тона) и расширение при наведении/перетаскивании сохранены.",
+        "Сохранены все функции 2.18: стиль Flow по умолчанию и четыре стиля с акцентами, соцсеть (глобальный поиск пользователей, заявки в друзья, чаты 1-на-1 с непрочитанными), синхронизация плейлистов с аккаунтом, плавающий мини-плеер Dynamic Island с поддержкой Flow, мультфильмы и мультсериалы с сериями и озвучками, wake lock, шаринг плейлистов по ключу MP-XXXX-XXXX-XXXX, виджет, устойчивый апдейтер с зеркалом, друзья, таймер сна и источники. Windows 2.19 синхронизирован с Android."
+      ],
+      "files": [
+        {
+          "name": "MusicPlayer.apk",
+          "path": "music.php?download=0",
+          "type": "apk",
+          "size": 5021143,
+          "sha256": "6AA03AA038E243119E3F3D866988DCB920935352E31B024CA33A33AB765C5730",
+          "platform": "Android 7+ — APK",
+          "mirrors": [
+            "https://pixelclient.apps.bot-hosting.cloud/releases/MusicPlayer.apk",
+            "https://ggn93360-creator.github.io/pixel_client_server/music-player/MusicPlayer.apk"
+          ]
+        },
+        {
+          "name": "MusicPlayer_Setup.exe",
+          "path": "music.php?download=1",
+          "type": "exe",
+          "size": 37100829,
+          "sha256": "D375345E945A2A826D6D4C71EC5DF03E6AFE15D59E1443DD8E55D64B88D511A7",
+          "platform": "Windows 10/11 — x64 — установщик",
+          "mirrors": [
+            "https://pixelclient.apps.bot-hosting.cloud/releases/MusicPlayer_Setup.exe",
+            "https://ggn93360-creator.github.io/pixel_client_server/music-player/MusicPlayer_Setup.exe"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v2.18",
       "title": "Music Player 2.18",
       "date": "2026-12-27",
