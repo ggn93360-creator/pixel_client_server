@@ -4,6 +4,43 @@
   },
   "releases": [
     {
+      "version": "v2.18",
+      "title": "Music Player 2.18",
+      "date": "2026-12-27",
+      "channel": "stable",
+      "notes": [
+        "Красивый кастомный скроллбар на PC и Android. На PC (WebView2) — тонкий скруглённый бегунок-«пилюля» с градиентом в цветах выбранной темы: Flow (индиго → мятный), Copper Cinema (тёплый медный/оранжевый), Neon Pulse (фиолетовый → циан), Aurora Glass (изумрудный → циан); в светлой теме — медные тона. В покое 6px, при наведении плавно расширяется до 8px, при перетаскивании ярче; в компактных зонах (боковое меню, чаты, соцсеть) тоньше (4px → 6px).",
+        "На Android — тонкий 4px градиентный бегунок в цветах темы (Flow, Copper, Neon, Aurora) в основных прокручиваемых областях: экраны/вкладки, список соцсети, чат. Горизонтальные ленты и чипы остаются без видимого скроллбара.",
+        "Сохранены все функции 2.17: стиль Flow по умолчанию и четыре стиля (Flow, Copper Cinema, Neon Pulse, Aurora Glass) с акцентами, социальная вкладка «Соцсеть» (глобальный поиск пользователей, заявки в друзья, дружеские чаты 1-на-1 с непрочитанными), синхронизация плейлистов с аккаунтом и ручные кнопки, плавающий мини-плеер Dynamic Island с поддержкой Flow, мультфильмы и мультсериалы с переключением серий и озвучек, wake lock, шаринг плейлистов по ключу MP-XXXX-XXXX-XXXX, виджет, устойчивый апдейтер с зеркалом, друзья, таймер сна и источники. Windows 2.18 синхронизирован с Android."
+      ],
+      "files": [
+        {
+          "name": "MusicPlayer.apk",
+          "path": "music.php?download=0",
+          "type": "apk",
+          "size": 4967696,
+          "sha256": "319D8B9B69AE9C184C9534D356F48EC500C6E7D10255028E5E36D5ABF6F39A9A",
+          "platform": "Android 7+ — APK",
+          "mirrors": [
+            "https://pixelclient.apps.bot-hosting.cloud/releases/MusicPlayer.apk",
+            "https://ggn93360-creator.github.io/pixel_client_server/music-player/MusicPlayer.apk"
+          ]
+        },
+        {
+          "name": "MusicPlayer_Setup.exe",
+          "path": "music.php?download=1",
+          "type": "exe",
+          "size": 37046557,
+          "sha256": "F958294DEAE7FE4474AAD2D77451EAE18A8F31F23CD432580F44AB8E22CF376A",
+          "platform": "Windows 10/11 — x64 — установщик",
+          "mirrors": [
+            "https://pixelclient.apps.bot-hosting.cloud/releases/MusicPlayer_Setup.exe",
+            "https://ggn93360-creator.github.io/pixel_client_server/music-player/MusicPlayer_Setup.exe"
+          ]
+        }
+      ]
+    },
+    {
       "version": "v2.17",
       "title": "Music Player 2.17",
       "date": "2026-12-27",
